@@ -1,10 +1,26 @@
-requests<2.32.3,>=2.31.0
-qiskit>=1.1.0,<2.0.0
-amazon-braket-sdk>=1.80.0,<2.0.0
-qiskit-ibm-runtime>=0.23.0,<1.0.0
-qiskit-aer>=0.14.2,<1.0.0
-flask>=3.0.3,<4.0.0
-pymongo>=4.7.3,<5.0.0
-antlr4-python3-runtime==4.9.2
-numpy>=1.22.4,<2
+# Core web, config, storage, and testing
+flask>=3.1.0,<4.0.0
+requests>=2.32.3,<3.0.0
+pymongo>=4.10.0,<5.0.0
 python-dotenv>=1.0.1,<2.0.0
+pytest>=8.0.0,<10.0.0
+numpy>=2.0.0,<3.0.0
+
+# Quantum core & IBM Quantum
+qiskit[qasm3-import]>=2.0.0,<3.0.0
+qiskit-aer>=0.17.0,<1.0.0
+qiskit-ibm-runtime>=0.40.0,<1.0.0
+
+# Amazon Braket (AWS)
+amazon-braket-sdk>=1.90.0,<2.0.0
+
+# Azure Quantum & Q#
+qdk[azure,qiskit]>=1.20.0,<2.0.0
+azure-quantum[qiskit]>=3.8.0,<4.0.0
+
+# Multi-language automatic translation & additional SDKs
+qbraid>=0.11.0,<1.0.0
+openqasm3>=1.0.0,<2.0.0
+cirq-core>=1.5.0,<2.0.0
+ply>=3.11,<4.0.0
+pennylane>=0.43.0,<1.0.0

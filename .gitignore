@@ -1,0 +1,5 @@
+# Virtual environment & caches
+env/
+.pytest_cache/
+__pycache__/
+*.pyc
